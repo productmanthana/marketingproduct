@@ -2,6 +2,9 @@ import app from "./app";
 import { logger } from "./lib/logger";
 import { startScheduler } from "./lib/outreach";
 import { startInboxSync } from "./lib/inbox-sync";
+import { startMeetingAutomation } from "./lib/meetings";
+import { startWarmup } from "./lib/warmup";
+import { startAutoDialer } from "./lib/auto-dialer";
 
 const rawPort = process.env["PORT"];
 
@@ -26,4 +29,7 @@ app.listen(port, (err) => {
   logger.info({ port }, "Server listening");
   startScheduler();
   startInboxSync();
+  startMeetingAutomation();
+  startWarmup();
+  startAutoDialer();
 });

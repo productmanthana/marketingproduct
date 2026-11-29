@@ -39,4 +39,35 @@ export interface SettingsInput {
   voiceApiKey?: string;
   voicePhoneNumberId?: string;
   voiceName?: string;
+  /**
+     * @minLength 3
+     * @maxLength 3
+     */
+  currency?: string;
+  /** Send inside the window of each person's own time zone */
+  sendInLeadTimezone?: boolean;
+  /**
+     * @minimum 0
+     * @maximum 100
+     */
+  bouncePausePercent?: number;
+  /**
+     * @minimum 0
+     * @maximum 72
+     */
+  meetingReminderHours?: number;
+  /**
+     * @minimum 0
+     * @maximum 50
+     */
+  warmupPerDay?: number;
+  /** Dial queued calls automatically inside the send window */
+  autoDialEnabled?: boolean;
+  /** @minimum 1 */
+  callDailyLimit?: number;
+  /**
+     * @minimum 1
+     * @maximum 10
+     */
+  callConcurrency?: number;
 }

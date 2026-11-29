@@ -32,4 +32,32 @@ export interface Settings {
   voicePhoneNumberId?: string;
   voiceName?: string;
   voiceConnected?: boolean;
+  /** ISO 4217 code used for deal amounts */
+  currency?: string;
+  /** Send inside the window of each person's own time zone */
+  sendInLeadTimezone?: boolean;
+  /**
+     * @minimum 0
+     * @maximum 100
+     */
+  bouncePausePercent?: number;
+  /**
+     * @minimum 0
+     * @maximum 72
+     */
+  meetingReminderHours?: number;
+  /**
+     * @minimum 0
+     * @maximum 50
+     */
+  warmupPerDay?: number;
+  /** Dial queued calls automatically inside the send window */
+  autoDialEnabled?: boolean;
+  /** @minimum 1 */
+  callDailyLimit?: number;
+  /**
+     * @minimum 1
+     * @maximum 10
+     */
+  callConcurrency?: number;
 }
