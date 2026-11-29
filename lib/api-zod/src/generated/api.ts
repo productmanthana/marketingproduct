@@ -2434,7 +2434,6 @@ export const getSettingsResponseMeetingReminderHoursMax = 72;
 export const getSettingsResponseWarmupPerDayMin = 0;
 export const getSettingsResponseWarmupPerDayMax = 50;
 
-export const getSettingsResponseCallDailyLimitMax = 1000;
 
 export const getSettingsResponseCallConcurrencyMax = 10;
 
@@ -2469,7 +2468,7 @@ export const GetSettingsResponse = zod.object({
   "meetingReminderHours": zod.int().min(getSettingsResponseMeetingReminderHoursMin).max(getSettingsResponseMeetingReminderHoursMax).optional(),
   "warmupPerDay": zod.int().min(getSettingsResponseWarmupPerDayMin).max(getSettingsResponseWarmupPerDayMax).optional(),
   "autoDialEnabled": zod.boolean().optional().describe('Dial queued calls automatically inside the send window'),
-  "callDailyLimit": zod.int().min(1).max(getSettingsResponseCallDailyLimitMax).optional(),
+  "callDailyLimit": zod.int().min(1).optional(),
   "callConcurrency": zod.int().min(1).max(getSettingsResponseCallConcurrencyMax).optional()
 })
 
@@ -2491,7 +2490,6 @@ export const updateSettingsBodyMeetingReminderHoursMax = 72;
 export const updateSettingsBodyWarmupPerDayMin = 0;
 export const updateSettingsBodyWarmupPerDayMax = 50;
 
-export const updateSettingsBodyCallDailyLimitMax = 1000;
 
 export const updateSettingsBodyCallConcurrencyMax = 10;
 
@@ -2526,7 +2524,7 @@ export const UpdateSettingsBody = zod.object({
   "meetingReminderHours": zod.int().min(updateSettingsBodyMeetingReminderHoursMin).max(updateSettingsBodyMeetingReminderHoursMax).optional(),
   "warmupPerDay": zod.int().min(updateSettingsBodyWarmupPerDayMin).max(updateSettingsBodyWarmupPerDayMax).optional(),
   "autoDialEnabled": zod.boolean().optional().describe('Dial queued calls automatically inside the send window'),
-  "callDailyLimit": zod.int().min(1).max(updateSettingsBodyCallDailyLimitMax).optional(),
+  "callDailyLimit": zod.int().min(1).optional(),
   "callConcurrency": zod.int().min(1).max(updateSettingsBodyCallConcurrencyMax).optional()
 })
 
@@ -2539,7 +2537,6 @@ export const updateSettingsResponseMeetingReminderHoursMax = 72;
 export const updateSettingsResponseWarmupPerDayMin = 0;
 export const updateSettingsResponseWarmupPerDayMax = 50;
 
-export const updateSettingsResponseCallDailyLimitMax = 1000;
 
 export const updateSettingsResponseCallConcurrencyMax = 10;
 
@@ -2574,7 +2571,7 @@ export const UpdateSettingsResponse = zod.object({
   "meetingReminderHours": zod.int().min(updateSettingsResponseMeetingReminderHoursMin).max(updateSettingsResponseMeetingReminderHoursMax).optional(),
   "warmupPerDay": zod.int().min(updateSettingsResponseWarmupPerDayMin).max(updateSettingsResponseWarmupPerDayMax).optional(),
   "autoDialEnabled": zod.boolean().optional().describe('Dial queued calls automatically inside the send window'),
-  "callDailyLimit": zod.int().min(1).max(updateSettingsResponseCallDailyLimitMax).optional(),
+  "callDailyLimit": zod.int().min(1).optional(),
   "callConcurrency": zod.int().min(1).max(updateSettingsResponseCallConcurrencyMax).optional()
 })
 

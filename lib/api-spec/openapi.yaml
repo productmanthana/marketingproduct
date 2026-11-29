@@ -2201,7 +2201,7 @@ components:
         meetingReminderHours: { type: integer, minimum: 0, maximum: 72 }
         warmupPerDay: { type: integer, minimum: 0, maximum: 50 }
         autoDialEnabled: { type: boolean, description: "Dial queued calls automatically inside the send window" }
-        callDailyLimit: { type: integer, minimum: 1, maximum: 1000 }
+        callDailyLimit: { type: integer, minimum: 1 }
         callConcurrency: { type: integer, minimum: 1, maximum: 10 }
     CalendarStatus:
       type: object
@@ -2276,7 +2276,7 @@ components:
         meetingReminderHours: { type: integer, minimum: 0, maximum: 72 }
         warmupPerDay: { type: integer, minimum: 0, maximum: 50 }
         autoDialEnabled: { type: boolean, description: "Dial queued calls automatically inside the send window" }
-        callDailyLimit: { type: integer, minimum: 1, maximum: 1000 }
+        callDailyLimit: { type: integer, minimum: 1 }
         callConcurrency: { type: integer, minimum: 1, maximum: 10 }
 
     Mailbox:

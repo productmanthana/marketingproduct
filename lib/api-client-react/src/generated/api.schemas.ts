@@ -1339,10 +1339,7 @@ export interface Settings {
   warmupPerDay?: number;
   /** Dial queued calls automatically inside the send window */
   autoDialEnabled?: boolean;
-  /**
-     * @minimum 1
-     * @maximum 1000
-     */
+  /** @minimum 1 */
   callDailyLimit?: number;
   /**
      * @minimum 1
@@ -1479,10 +1476,7 @@ export interface SettingsInput {
   warmupPerDay?: number;
   /** Dial queued calls automatically inside the send window */
   autoDialEnabled?: boolean;
-  /**
-     * @minimum 1
-     * @maximum 1000
-     */
+  /** @minimum 1 */
   callDailyLimit?: number;
   /**
      * @minimum 1

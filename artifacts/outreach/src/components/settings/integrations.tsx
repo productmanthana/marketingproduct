@@ -67,7 +67,7 @@ export function VoicePanel({ f, set, connected, delay }: { f: IntegrationForm; s
           <Switch checked={f.autoDialEnabled} onCheckedChange={(v) => set("autoDialEnabled", v)} data-testid="switch-auto-dial" />
         </label>
         <div className="grid grid-cols-2 gap-2.5">
-          <div><Label className="text-xs">Calls per day</Label><Input type="number" min={1} max={1000} value={f.callDailyLimit} onChange={(e) => set("callDailyLimit", Number(e.target.value))} data-testid="input-call-daily-limit" /></div>
+          <div><Label className="text-xs">Calls per day</Label><Input type="number" min={1} step={1} value={f.callDailyLimit} onChange={(e) => set("callDailyLimit", Math.max(1, Math.floor(Number(e.target.value)) || 1))} data-testid="input-call-daily-limit" /></div>
           <div><Label className="text-xs">Calls at the same time</Label><Input type="number" min={1} max={10} value={f.callConcurrency} onChange={(e) => set("callConcurrency", Number(e.target.value))} data-testid="input-call-concurrency" /></div>
         </div>
         <div><TestButton provider="voice" /></div>
